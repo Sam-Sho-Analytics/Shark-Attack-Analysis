@@ -1,6 +1,3 @@
-# Shark-Attack-Analysis
-Global analysis of shark attack patterns, geographic hotspots, injury trends and risk factors using Excel, Power Query and Power BI.
-
 # 🦈 Shark Attack Analysis | Global Trends, Injury Patterns & Risk Factors
 
 ## 1. Project Overview
@@ -13,7 +10,7 @@ The objective is to transform raw historical records into meaningful insights th
 
 ## Dashboard Preview
 
-![Shark Attack Analysis Dashboard](Images/shark-attack-dashboard.png)
+![Shark Attack Analysis Dashboard](SHARK_ATTACK_ANALYTICS_DASHBOARD.png)
 
 ## 2. Business Objectives
 
